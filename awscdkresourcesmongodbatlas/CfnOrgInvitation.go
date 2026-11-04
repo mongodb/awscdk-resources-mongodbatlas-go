@@ -5,6 +5,7 @@ import (
 	_init_ "github.com/mongodb/awscdk-resources-mongodbatlas-go/awscdkresourcesmongodbatlas/v4/jsii"
 
 	"github.com/aws/aws-cdk-go/awscdk/v2"
+	"github.com/aws/aws-cdk-go/awscdk/v2/interfaces"
 	"github.com/aws/constructs-go/constructs/v10"
 	"github.com/mongodb/awscdk-resources-mongodbatlas-go/awscdkresourcesmongodbatlas/v4/internal"
 )
@@ -23,12 +24,14 @@ type CfnOrgInvitation interface {
 	// Options for this resource, such as condition, update policy etc.
 	CfnOptions() awscdk.ICfnResourceOptions
 	CfnProperties() *map[string]interface{}
+	CfnPropertyNames() *map[string]*string
 	// AWS resource type.
 	CfnResourceType() *string
 	// Returns: the stack trace of the point where this Resource was created from, sourced
 	// from the +metadata+ entry typed +aws:cdk:logicalId+, and with the bottom-most
 	// node +internal+ entries filtered.
 	CreationStack() *[]*string
+	Env() *interfaces.ResourceEnvironment
 	// The logical ID for this CloudFormation stack element.
 	//
 	// The logical ID of the element
@@ -69,11 +72,20 @@ type CfnOrgInvitation interface {
 	AddDeletionOverride(path *string)
 	// Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned.
 	//
-	// This can be used for resources across stacks (or nested stack) boundaries
-	// and the dependency will automatically be transferred to the relevant scope.
+	// This method has been renamed to `addResourceDependency` to more clearly
+	// set it apart from `construct.node.addDependency`. See the documentation
+	// of that function for more details.
+	// Deprecated: Use `addResourceDependency` instead.
 	AddDependency(target awscdk.CfnResource)
 	// Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned.
-	// Deprecated: use addDependency.
+	//
+	// This can be used for resources across stacks (or nested stack) boundaries
+	// and the dependency will automatically be transferred to the relevant scope.
+	//
+	// This method has been renamed to `addResourceDependency`, which makes it
+	// more clear that this method operates at a different level from the
+	// construct-level `construct.node.addDependency()` mechanism.
+	// Deprecated: Use `addResourceDependency` instead.
 	AddDependsOn(target awscdk.CfnResource)
 	// Add a value to the CloudFormation Resource Metadata.
 	// See: https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/metadata-section-structure.html
@@ -133,6 +145,20 @@ type CfnOrgInvitation interface {
 	//
 	// Syntactic sugar for `addOverride("Properties.<...>", value)`.
 	AddPropertyOverride(propertyPath *string, value interface{})
+	// Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned.
+	//
+	// This can be used for resources across stacks (or nested stack) boundaries
+	// and the dependency will automatically be transferred to the relevant scope.
+	//
+	// This method only adds dependencies between L1 resources. If you are
+	// looking for a generic construct-to-construct dependency mechanism that works
+	// for all constructs including L2s, use `construct.node.addDependency` instead.
+	AddResourceDependency(target awscdk.CfnResource, reason *string)
+	// Sets the cross-stack reference strength for this resource.
+	//
+	// When set, any cross-stack reference to this resource will use the specified
+	// strength instead of the global default from the consuming stack's context.
+	ApplyCrossStackReferenceStrength(strength awscdk.ReferenceStrength)
 	// Sets the deletion policy of the resource based on the removal policy specified.
 	//
 	// The Removal Policy controls what happens to this resource when it stops
@@ -148,6 +174,7 @@ type CfnOrgInvitation interface {
 	// See: https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-attribute-deletionpolicy.html#aws-attribute-deletionpolicy-options
 	//
 	ApplyRemovalPolicy(policy awscdk.RemovalPolicy, options *awscdk.RemovalPolicyOptions)
+	CfnPropertyName(cdkPropertyName *string) *string
 	// Returns a token for an runtime attribute of this resource.
 	//
 	// Ideally, use generated attribute accessors (e.g. `resource.arn`), but this can be used for future compatibility
@@ -161,20 +188,25 @@ type CfnOrgInvitation interface {
 	// node metadata ends up in the Cloud Assembly.
 	//
 	GetMetadata(key *string) interface{}
-	// Retrieves an array of resources this resource depends on.
+	// Retrieves an array of resources and stacks this resource depends on.
 	//
-	// This assembles dependencies on resources across stacks (including nested stacks)
-	// automatically.
+	// For resources depended on directly, returns the `CfnResource` object. For
+	// dependencies on other stacks, returns the `Stack` object. The order of the
+	// array is not guaranteed.
 	ObtainDependencies() *[]interface{}
-	// Get a shallow copy of dependencies between this resource and other resources in the same stack.
-	ObtainResourceDependencies() *[]awscdk.CfnResource
 	// Overrides the auto-generated logical ID with a specific ID.
 	OverrideLogicalId(newLogicalId *string)
 	// Indicates that this resource no longer depends on another resource.
 	//
 	// This can be used for resources across stacks (including nested stacks)
 	// and the dependency will automatically be removed from the relevant scope.
+	// Deprecated: Use `removeResourceDependency` instead.
 	RemoveDependency(target awscdk.CfnResource)
+	// Indicates that this resource no longer depends on another resource.
+	//
+	// This can be used for resources across stacks (including nested stacks)
+	// and the dependency will automatically be removed from the relevant scope.
+	RemoveResourceDependency(target awscdk.CfnResource)
 	RenderProperties(props *map[string]interface{}) *map[string]interface{}
 	// Replaces one dependency with another.
 	ReplaceDependency(target awscdk.CfnResource, newTarget awscdk.CfnResource)
@@ -188,6 +220,13 @@ type CfnOrgInvitation interface {
 	// Returns: a string representation of this resource.
 	ToString() *string
 	ValidateProperties(_properties interface{})
+	// Applies one or more mixins to this construct.
+	//
+	// Mixins are applied in order. The list of constructs is captured at the
+	// start of the call, so constructs added by a mixin will not be visited.
+	// Use multiple `with()` calls if subsequent mixins should apply to added
+	// constructs.
+	With(mixins ...constructs.IMixin) constructs.IConstruct
 }
 
 // The jsii proxy struct for CfnOrgInvitation
@@ -255,6 +294,16 @@ func (j *jsiiProxy_CfnOrgInvitation) CfnProperties() *map[string]interface{} {
 	return returns
 }
 
+func (j *jsiiProxy_CfnOrgInvitation) CfnPropertyNames() *map[string]*string {
+	var returns *map[string]*string
+	_jsii_.Get(
+		j,
+		"cfnPropertyNames",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_CfnOrgInvitation) CfnResourceType() *string {
 	var returns *string
 	_jsii_.Get(
@@ -270,6 +319,16 @@ func (j *jsiiProxy_CfnOrgInvitation) CreationStack() *[]*string {
 	_jsii_.Get(
 		j,
 		"creationStack",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_CfnOrgInvitation) Env() *interfaces.ResourceEnvironment {
+	var returns *interfaces.ResourceEnvironment
+	_jsii_.Get(
+		j,
+		"env",
 		&returns,
 	)
 	return returns
@@ -420,8 +479,21 @@ func CfnOrgInvitation_IsCfnResource(x interface{}) *bool {
 
 // Checks if `x` is a construct.
 //
+// Use this method instead of `instanceof` to properly detect `Construct`
+// instances, even when the construct library is symlinked.
+//
+// Explanation: in JavaScript, multiple copies of the `constructs` library on
+// disk are seen as independent, completely different libraries. As a
+// consequence, the class `Construct` in each copy of the `constructs` library
+// is seen as a different class, and an instance of one class will not test as
+// `instanceof` the other class. `npm install` will not create installations
+// like this, but users may manually symlink construct libraries together or
+// use a monorepo tool: in those cases, multiple copies of the `constructs`
+// library can be accidentally installed, and `instanceof` will behave
+// unpredictably. It is safest to avoid using `instanceof`, and using
+// this type-testing method instead.
+//
 // Returns: true if `x` is an object created from a class which extends `Construct`.
-// Deprecated: use `x instanceof Construct` instead.
 func CfnOrgInvitation_IsConstruct(x interface{}) *bool {
 	_init_.Initialize()
 
@@ -528,6 +600,28 @@ func (c *jsiiProxy_CfnOrgInvitation) AddPropertyOverride(propertyPath *string, v
 	)
 }
 
+func (c *jsiiProxy_CfnOrgInvitation) AddResourceDependency(target awscdk.CfnResource, reason *string) {
+	if err := c.validateAddResourceDependencyParameters(target); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		c,
+		"addResourceDependency",
+		[]interface{}{target, reason},
+	)
+}
+
+func (c *jsiiProxy_CfnOrgInvitation) ApplyCrossStackReferenceStrength(strength awscdk.ReferenceStrength) {
+	if err := c.validateApplyCrossStackReferenceStrengthParameters(strength); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		c,
+		"applyCrossStackReferenceStrength",
+		[]interface{}{strength},
+	)
+}
+
 func (c *jsiiProxy_CfnOrgInvitation) ApplyRemovalPolicy(policy awscdk.RemovalPolicy, options *awscdk.RemovalPolicyOptions) {
 	if err := c.validateApplyRemovalPolicyParameters(options); err != nil {
 		panic(err)
@@ -537,6 +631,22 @@ func (c *jsiiProxy_CfnOrgInvitation) ApplyRemovalPolicy(policy awscdk.RemovalPol
 		"applyRemovalPolicy",
 		[]interface{}{policy, options},
 	)
+}
+
+func (c *jsiiProxy_CfnOrgInvitation) CfnPropertyName(cdkPropertyName *string) *string {
+	if err := c.validateCfnPropertyNameParameters(cdkPropertyName); err != nil {
+		panic(err)
+	}
+	var returns *string
+
+	_jsii_.Invoke(
+		c,
+		"cfnPropertyName",
+		[]interface{}{cdkPropertyName},
+		&returns,
+	)
+
+	return returns
 }
 
 func (c *jsiiProxy_CfnOrgInvitation) GetAtt(attributeName *string, typeHint awscdk.ResolutionTypeHint) awscdk.Reference {
@@ -584,19 +694,6 @@ func (c *jsiiProxy_CfnOrgInvitation) ObtainDependencies() *[]interface{} {
 	return returns
 }
 
-func (c *jsiiProxy_CfnOrgInvitation) ObtainResourceDependencies() *[]awscdk.CfnResource {
-	var returns *[]awscdk.CfnResource
-
-	_jsii_.Invoke(
-		c,
-		"obtainResourceDependencies",
-		nil, // no parameters
-		&returns,
-	)
-
-	return returns
-}
-
 func (c *jsiiProxy_CfnOrgInvitation) OverrideLogicalId(newLogicalId *string) {
 	if err := c.validateOverrideLogicalIdParameters(newLogicalId); err != nil {
 		panic(err)
@@ -615,6 +712,17 @@ func (c *jsiiProxy_CfnOrgInvitation) RemoveDependency(target awscdk.CfnResource)
 	_jsii_.InvokeVoid(
 		c,
 		"removeDependency",
+		[]interface{}{target},
+	)
+}
+
+func (c *jsiiProxy_CfnOrgInvitation) RemoveResourceDependency(target awscdk.CfnResource) {
+	if err := c.validateRemoveResourceDependencyParameters(target); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		c,
+		"removeResourceDependency",
 		[]interface{}{target},
 	)
 }
@@ -681,5 +789,23 @@ func (c *jsiiProxy_CfnOrgInvitation) ValidateProperties(_properties interface{})
 		"validateProperties",
 		[]interface{}{_properties},
 	)
+}
+
+func (c *jsiiProxy_CfnOrgInvitation) With(mixins ...constructs.IMixin) constructs.IConstruct {
+	args := []interface{}{}
+	for _, a := range mixins {
+		args = append(args, a)
+	}
+
+	var returns constructs.IConstruct
+
+	_jsii_.Invoke(
+		c,
+		"with",
+		args,
+		&returns,
+	)
+
+	return returns
 }
 

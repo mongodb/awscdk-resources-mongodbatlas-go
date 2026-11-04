@@ -32,7 +32,19 @@ func (c *jsiiProxy_CfnNetworkContainer) validateAddPropertyOverrideParameters(pr
 	return nil
 }
 
+func (c *jsiiProxy_CfnNetworkContainer) validateAddResourceDependencyParameters(target awscdk.CfnResource) error {
+	return nil
+}
+
+func (c *jsiiProxy_CfnNetworkContainer) validateApplyCrossStackReferenceStrengthParameters(strength awscdk.ReferenceStrength) error {
+	return nil
+}
+
 func (c *jsiiProxy_CfnNetworkContainer) validateApplyRemovalPolicyParameters(options *awscdk.RemovalPolicyOptions) error {
+	return nil
+}
+
+func (c *jsiiProxy_CfnNetworkContainer) validateCfnPropertyNameParameters(cdkPropertyName *string) error {
 	return nil
 }
 
@@ -49,6 +61,10 @@ func (c *jsiiProxy_CfnNetworkContainer) validateOverrideLogicalIdParameters(newL
 }
 
 func (c *jsiiProxy_CfnNetworkContainer) validateRemoveDependencyParameters(target awscdk.CfnResource) error {
+	return nil
+}
+
+func (c *jsiiProxy_CfnNetworkContainer) validateRemoveResourceDependencyParameters(target awscdk.CfnResource) error {
 	return nil
 }
 

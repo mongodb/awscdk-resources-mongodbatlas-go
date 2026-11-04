@@ -32,7 +32,19 @@ func (c *jsiiProxy_CfnPrivatelinkEndpointServiceDataFederationOnlineArchive) val
 	return nil
 }
 
+func (c *jsiiProxy_CfnPrivatelinkEndpointServiceDataFederationOnlineArchive) validateAddResourceDependencyParameters(target awscdk.CfnResource) error {
+	return nil
+}
+
+func (c *jsiiProxy_CfnPrivatelinkEndpointServiceDataFederationOnlineArchive) validateApplyCrossStackReferenceStrengthParameters(strength awscdk.ReferenceStrength) error {
+	return nil
+}
+
 func (c *jsiiProxy_CfnPrivatelinkEndpointServiceDataFederationOnlineArchive) validateApplyRemovalPolicyParameters(options *awscdk.RemovalPolicyOptions) error {
+	return nil
+}
+
+func (c *jsiiProxy_CfnPrivatelinkEndpointServiceDataFederationOnlineArchive) validateCfnPropertyNameParameters(cdkPropertyName *string) error {
 	return nil
 }
 
@@ -49,6 +61,10 @@ func (c *jsiiProxy_CfnPrivatelinkEndpointServiceDataFederationOnlineArchive) val
 }
 
 func (c *jsiiProxy_CfnPrivatelinkEndpointServiceDataFederationOnlineArchive) validateRemoveDependencyParameters(target awscdk.CfnResource) error {
+	return nil
+}
+
+func (c *jsiiProxy_CfnPrivatelinkEndpointServiceDataFederationOnlineArchive) validateRemoveResourceDependencyParameters(target awscdk.CfnResource) error {
 	return nil
 }
 

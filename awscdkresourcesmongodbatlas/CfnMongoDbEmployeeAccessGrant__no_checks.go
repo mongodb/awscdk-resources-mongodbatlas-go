@@ -32,7 +32,19 @@ func (c *jsiiProxy_CfnMongoDbEmployeeAccessGrant) validateAddPropertyOverridePar
 	return nil
 }
 
+func (c *jsiiProxy_CfnMongoDbEmployeeAccessGrant) validateAddResourceDependencyParameters(target awscdk.CfnResource) error {
+	return nil
+}
+
+func (c *jsiiProxy_CfnMongoDbEmployeeAccessGrant) validateApplyCrossStackReferenceStrengthParameters(strength awscdk.ReferenceStrength) error {
+	return nil
+}
+
 func (c *jsiiProxy_CfnMongoDbEmployeeAccessGrant) validateApplyRemovalPolicyParameters(options *awscdk.RemovalPolicyOptions) error {
+	return nil
+}
+
+func (c *jsiiProxy_CfnMongoDbEmployeeAccessGrant) validateCfnPropertyNameParameters(cdkPropertyName *string) error {
 	return nil
 }
 
@@ -49,6 +61,10 @@ func (c *jsiiProxy_CfnMongoDbEmployeeAccessGrant) validateOverrideLogicalIdParam
 }
 
 func (c *jsiiProxy_CfnMongoDbEmployeeAccessGrant) validateRemoveDependencyParameters(target awscdk.CfnResource) error {
+	return nil
+}
+
+func (c *jsiiProxy_CfnMongoDbEmployeeAccessGrant) validateRemoveResourceDependencyParameters(target awscdk.CfnResource) error {
 	return nil
 }
 

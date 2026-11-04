@@ -79,9 +79,33 @@ func (c *jsiiProxy_CfnPrivateEndPointRegionalMode) validateAddPropertyOverridePa
 	return nil
 }
 
+func (c *jsiiProxy_CfnPrivateEndPointRegionalMode) validateAddResourceDependencyParameters(target awscdk.CfnResource) error {
+	if target == nil {
+		return fmt.Errorf("parameter target is required, but nil was provided")
+	}
+
+	return nil
+}
+
+func (c *jsiiProxy_CfnPrivateEndPointRegionalMode) validateApplyCrossStackReferenceStrengthParameters(strength awscdk.ReferenceStrength) error {
+	if strength == "" {
+		return fmt.Errorf("parameter strength is required, but nil was provided")
+	}
+
+	return nil
+}
+
 func (c *jsiiProxy_CfnPrivateEndPointRegionalMode) validateApplyRemovalPolicyParameters(options *awscdk.RemovalPolicyOptions) error {
 	if err := _jsii_.ValidateStruct(options, func() string { return "parameter options" }); err != nil {
 		return err
+	}
+
+	return nil
+}
+
+func (c *jsiiProxy_CfnPrivateEndPointRegionalMode) validateCfnPropertyNameParameters(cdkPropertyName *string) error {
+	if cdkPropertyName == nil {
+		return fmt.Errorf("parameter cdkPropertyName is required, but nil was provided")
 	}
 
 	return nil
@@ -112,6 +136,14 @@ func (c *jsiiProxy_CfnPrivateEndPointRegionalMode) validateOverrideLogicalIdPara
 }
 
 func (c *jsiiProxy_CfnPrivateEndPointRegionalMode) validateRemoveDependencyParameters(target awscdk.CfnResource) error {
+	if target == nil {
+		return fmt.Errorf("parameter target is required, but nil was provided")
+	}
+
+	return nil
+}
+
+func (c *jsiiProxy_CfnPrivateEndPointRegionalMode) validateRemoveResourceDependencyParameters(target awscdk.CfnResource) error {
 	if target == nil {
 		return fmt.Errorf("parameter target is required, but nil was provided")
 	}

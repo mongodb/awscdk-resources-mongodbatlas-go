@@ -32,7 +32,19 @@ func (c *jsiiProxy_CfnLdapVerify) validateAddPropertyOverrideParameters(property
 	return nil
 }
 
+func (c *jsiiProxy_CfnLdapVerify) validateAddResourceDependencyParameters(target awscdk.CfnResource) error {
+	return nil
+}
+
+func (c *jsiiProxy_CfnLdapVerify) validateApplyCrossStackReferenceStrengthParameters(strength awscdk.ReferenceStrength) error {
+	return nil
+}
+
 func (c *jsiiProxy_CfnLdapVerify) validateApplyRemovalPolicyParameters(options *awscdk.RemovalPolicyOptions) error {
+	return nil
+}
+
+func (c *jsiiProxy_CfnLdapVerify) validateCfnPropertyNameParameters(cdkPropertyName *string) error {
 	return nil
 }
 
@@ -49,6 +61,10 @@ func (c *jsiiProxy_CfnLdapVerify) validateOverrideLogicalIdParameters(newLogical
 }
 
 func (c *jsiiProxy_CfnLdapVerify) validateRemoveDependencyParameters(target awscdk.CfnResource) error {
+	return nil
+}
+
+func (c *jsiiProxy_CfnLdapVerify) validateRemoveResourceDependencyParameters(target awscdk.CfnResource) error {
 	return nil
 }
 

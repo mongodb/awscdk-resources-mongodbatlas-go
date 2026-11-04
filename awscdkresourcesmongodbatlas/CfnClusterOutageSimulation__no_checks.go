@@ -32,7 +32,19 @@ func (c *jsiiProxy_CfnClusterOutageSimulation) validateAddPropertyOverrideParame
 	return nil
 }
 
+func (c *jsiiProxy_CfnClusterOutageSimulation) validateAddResourceDependencyParameters(target awscdk.CfnResource) error {
+	return nil
+}
+
+func (c *jsiiProxy_CfnClusterOutageSimulation) validateApplyCrossStackReferenceStrengthParameters(strength awscdk.ReferenceStrength) error {
+	return nil
+}
+
 func (c *jsiiProxy_CfnClusterOutageSimulation) validateApplyRemovalPolicyParameters(options *awscdk.RemovalPolicyOptions) error {
+	return nil
+}
+
+func (c *jsiiProxy_CfnClusterOutageSimulation) validateCfnPropertyNameParameters(cdkPropertyName *string) error {
 	return nil
 }
 
@@ -49,6 +61,10 @@ func (c *jsiiProxy_CfnClusterOutageSimulation) validateOverrideLogicalIdParamete
 }
 
 func (c *jsiiProxy_CfnClusterOutageSimulation) validateRemoveDependencyParameters(target awscdk.CfnResource) error {
+	return nil
+}
+
+func (c *jsiiProxy_CfnClusterOutageSimulation) validateRemoveResourceDependencyParameters(target awscdk.CfnResource) error {
 	return nil
 }
 

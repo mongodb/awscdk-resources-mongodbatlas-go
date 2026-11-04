@@ -32,7 +32,19 @@ func (c *jsiiProxy_CfnCloudBackupSnapshotExportBucket) validateAddPropertyOverri
 	return nil
 }
 
+func (c *jsiiProxy_CfnCloudBackupSnapshotExportBucket) validateAddResourceDependencyParameters(target awscdk.CfnResource) error {
+	return nil
+}
+
+func (c *jsiiProxy_CfnCloudBackupSnapshotExportBucket) validateApplyCrossStackReferenceStrengthParameters(strength awscdk.ReferenceStrength) error {
+	return nil
+}
+
 func (c *jsiiProxy_CfnCloudBackupSnapshotExportBucket) validateApplyRemovalPolicyParameters(options *awscdk.RemovalPolicyOptions) error {
+	return nil
+}
+
+func (c *jsiiProxy_CfnCloudBackupSnapshotExportBucket) validateCfnPropertyNameParameters(cdkPropertyName *string) error {
 	return nil
 }
 
@@ -49,6 +61,10 @@ func (c *jsiiProxy_CfnCloudBackupSnapshotExportBucket) validateOverrideLogicalId
 }
 
 func (c *jsiiProxy_CfnCloudBackupSnapshotExportBucket) validateRemoveDependencyParameters(target awscdk.CfnResource) error {
+	return nil
+}
+
+func (c *jsiiProxy_CfnCloudBackupSnapshotExportBucket) validateRemoveResourceDependencyParameters(target awscdk.CfnResource) error {
 	return nil
 }
 

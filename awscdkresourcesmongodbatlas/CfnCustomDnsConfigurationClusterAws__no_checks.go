@@ -32,7 +32,19 @@ func (c *jsiiProxy_CfnCustomDnsConfigurationClusterAws) validateAddPropertyOverr
 	return nil
 }
 
+func (c *jsiiProxy_CfnCustomDnsConfigurationClusterAws) validateAddResourceDependencyParameters(target awscdk.CfnResource) error {
+	return nil
+}
+
+func (c *jsiiProxy_CfnCustomDnsConfigurationClusterAws) validateApplyCrossStackReferenceStrengthParameters(strength awscdk.ReferenceStrength) error {
+	return nil
+}
+
 func (c *jsiiProxy_CfnCustomDnsConfigurationClusterAws) validateApplyRemovalPolicyParameters(options *awscdk.RemovalPolicyOptions) error {
+	return nil
+}
+
+func (c *jsiiProxy_CfnCustomDnsConfigurationClusterAws) validateCfnPropertyNameParameters(cdkPropertyName *string) error {
 	return nil
 }
 
@@ -49,6 +61,10 @@ func (c *jsiiProxy_CfnCustomDnsConfigurationClusterAws) validateOverrideLogicalI
 }
 
 func (c *jsiiProxy_CfnCustomDnsConfigurationClusterAws) validateRemoveDependencyParameters(target awscdk.CfnResource) error {
+	return nil
+}
+
+func (c *jsiiProxy_CfnCustomDnsConfigurationClusterAws) validateRemoveResourceDependencyParameters(target awscdk.CfnResource) error {
 	return nil
 }
 

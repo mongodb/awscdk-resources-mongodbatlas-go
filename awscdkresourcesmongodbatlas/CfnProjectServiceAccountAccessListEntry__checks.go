@@ -79,9 +79,33 @@ func (c *jsiiProxy_CfnProjectServiceAccountAccessListEntry) validateAddPropertyO
 	return nil
 }
 
+func (c *jsiiProxy_CfnProjectServiceAccountAccessListEntry) validateAddResourceDependencyParameters(target awscdk.CfnResource) error {
+	if target == nil {
+		return fmt.Errorf("parameter target is required, but nil was provided")
+	}
+
+	return nil
+}
+
+func (c *jsiiProxy_CfnProjectServiceAccountAccessListEntry) validateApplyCrossStackReferenceStrengthParameters(strength awscdk.ReferenceStrength) error {
+	if strength == "" {
+		return fmt.Errorf("parameter strength is required, but nil was provided")
+	}
+
+	return nil
+}
+
 func (c *jsiiProxy_CfnProjectServiceAccountAccessListEntry) validateApplyRemovalPolicyParameters(options *awscdk.RemovalPolicyOptions) error {
 	if err := _jsii_.ValidateStruct(options, func() string { return "parameter options" }); err != nil {
 		return err
+	}
+
+	return nil
+}
+
+func (c *jsiiProxy_CfnProjectServiceAccountAccessListEntry) validateCfnPropertyNameParameters(cdkPropertyName *string) error {
+	if cdkPropertyName == nil {
+		return fmt.Errorf("parameter cdkPropertyName is required, but nil was provided")
 	}
 
 	return nil
@@ -112,6 +136,14 @@ func (c *jsiiProxy_CfnProjectServiceAccountAccessListEntry) validateOverrideLogi
 }
 
 func (c *jsiiProxy_CfnProjectServiceAccountAccessListEntry) validateRemoveDependencyParameters(target awscdk.CfnResource) error {
+	if target == nil {
+		return fmt.Errorf("parameter target is required, but nil was provided")
+	}
+
+	return nil
+}
+
+func (c *jsiiProxy_CfnProjectServiceAccountAccessListEntry) validateRemoveResourceDependencyParameters(target awscdk.CfnResource) error {
 	if target == nil {
 		return fmt.Errorf("parameter target is required, but nil was provided")
 	}

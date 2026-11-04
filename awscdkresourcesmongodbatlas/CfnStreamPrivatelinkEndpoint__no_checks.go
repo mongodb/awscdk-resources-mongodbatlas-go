@@ -32,7 +32,19 @@ func (c *jsiiProxy_CfnStreamPrivatelinkEndpoint) validateAddPropertyOverridePara
 	return nil
 }
 
+func (c *jsiiProxy_CfnStreamPrivatelinkEndpoint) validateAddResourceDependencyParameters(target awscdk.CfnResource) error {
+	return nil
+}
+
+func (c *jsiiProxy_CfnStreamPrivatelinkEndpoint) validateApplyCrossStackReferenceStrengthParameters(strength awscdk.ReferenceStrength) error {
+	return nil
+}
+
 func (c *jsiiProxy_CfnStreamPrivatelinkEndpoint) validateApplyRemovalPolicyParameters(options *awscdk.RemovalPolicyOptions) error {
+	return nil
+}
+
+func (c *jsiiProxy_CfnStreamPrivatelinkEndpoint) validateCfnPropertyNameParameters(cdkPropertyName *string) error {
 	return nil
 }
 
@@ -49,6 +61,10 @@ func (c *jsiiProxy_CfnStreamPrivatelinkEndpoint) validateOverrideLogicalIdParame
 }
 
 func (c *jsiiProxy_CfnStreamPrivatelinkEndpoint) validateRemoveDependencyParameters(target awscdk.CfnResource) error {
+	return nil
+}
+
+func (c *jsiiProxy_CfnStreamPrivatelinkEndpoint) validateRemoveResourceDependencyParameters(target awscdk.CfnResource) error {
 	return nil
 }
 

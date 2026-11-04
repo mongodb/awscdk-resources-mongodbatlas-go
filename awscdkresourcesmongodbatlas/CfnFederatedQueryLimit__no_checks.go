@@ -32,7 +32,19 @@ func (c *jsiiProxy_CfnFederatedQueryLimit) validateAddPropertyOverrideParameters
 	return nil
 }
 
+func (c *jsiiProxy_CfnFederatedQueryLimit) validateAddResourceDependencyParameters(target awscdk.CfnResource) error {
+	return nil
+}
+
+func (c *jsiiProxy_CfnFederatedQueryLimit) validateApplyCrossStackReferenceStrengthParameters(strength awscdk.ReferenceStrength) error {
+	return nil
+}
+
 func (c *jsiiProxy_CfnFederatedQueryLimit) validateApplyRemovalPolicyParameters(options *awscdk.RemovalPolicyOptions) error {
+	return nil
+}
+
+func (c *jsiiProxy_CfnFederatedQueryLimit) validateCfnPropertyNameParameters(cdkPropertyName *string) error {
 	return nil
 }
 
@@ -49,6 +61,10 @@ func (c *jsiiProxy_CfnFederatedQueryLimit) validateOverrideLogicalIdParameters(n
 }
 
 func (c *jsiiProxy_CfnFederatedQueryLimit) validateRemoveDependencyParameters(target awscdk.CfnResource) error {
+	return nil
+}
+
+func (c *jsiiProxy_CfnFederatedQueryLimit) validateRemoveResourceDependencyParameters(target awscdk.CfnResource) error {
 	return nil
 }
 

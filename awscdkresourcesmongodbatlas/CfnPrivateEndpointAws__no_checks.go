@@ -32,7 +32,19 @@ func (c *jsiiProxy_CfnPrivateEndpointAws) validateAddPropertyOverrideParameters(
 	return nil
 }
 
+func (c *jsiiProxy_CfnPrivateEndpointAws) validateAddResourceDependencyParameters(target awscdk.CfnResource) error {
+	return nil
+}
+
+func (c *jsiiProxy_CfnPrivateEndpointAws) validateApplyCrossStackReferenceStrengthParameters(strength awscdk.ReferenceStrength) error {
+	return nil
+}
+
 func (c *jsiiProxy_CfnPrivateEndpointAws) validateApplyRemovalPolicyParameters(options *awscdk.RemovalPolicyOptions) error {
+	return nil
+}
+
+func (c *jsiiProxy_CfnPrivateEndpointAws) validateCfnPropertyNameParameters(cdkPropertyName *string) error {
 	return nil
 }
 
@@ -49,6 +61,10 @@ func (c *jsiiProxy_CfnPrivateEndpointAws) validateOverrideLogicalIdParameters(ne
 }
 
 func (c *jsiiProxy_CfnPrivateEndpointAws) validateRemoveDependencyParameters(target awscdk.CfnResource) error {
+	return nil
+}
+
+func (c *jsiiProxy_CfnPrivateEndpointAws) validateRemoveResourceDependencyParameters(target awscdk.CfnResource) error {
 	return nil
 }
 

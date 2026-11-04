@@ -32,7 +32,19 @@ func (c *jsiiProxy_CfnCloudBackUpRestoreJobs) validateAddPropertyOverrideParamet
 	return nil
 }
 
+func (c *jsiiProxy_CfnCloudBackUpRestoreJobs) validateAddResourceDependencyParameters(target awscdk.CfnResource) error {
+	return nil
+}
+
+func (c *jsiiProxy_CfnCloudBackUpRestoreJobs) validateApplyCrossStackReferenceStrengthParameters(strength awscdk.ReferenceStrength) error {
+	return nil
+}
+
 func (c *jsiiProxy_CfnCloudBackUpRestoreJobs) validateApplyRemovalPolicyParameters(options *awscdk.RemovalPolicyOptions) error {
+	return nil
+}
+
+func (c *jsiiProxy_CfnCloudBackUpRestoreJobs) validateCfnPropertyNameParameters(cdkPropertyName *string) error {
 	return nil
 }
 
@@ -49,6 +61,10 @@ func (c *jsiiProxy_CfnCloudBackUpRestoreJobs) validateOverrideLogicalIdParameter
 }
 
 func (c *jsiiProxy_CfnCloudBackUpRestoreJobs) validateRemoveDependencyParameters(target awscdk.CfnResource) error {
+	return nil
+}
+
+func (c *jsiiProxy_CfnCloudBackUpRestoreJobs) validateRemoveResourceDependencyParameters(target awscdk.CfnResource) error {
 	return nil
 }
 

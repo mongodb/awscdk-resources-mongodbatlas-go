@@ -32,7 +32,19 @@ func (c *jsiiProxy_CfnX509AuthenticationDatabaseUser) validateAddPropertyOverrid
 	return nil
 }
 
+func (c *jsiiProxy_CfnX509AuthenticationDatabaseUser) validateAddResourceDependencyParameters(target awscdk.CfnResource) error {
+	return nil
+}
+
+func (c *jsiiProxy_CfnX509AuthenticationDatabaseUser) validateApplyCrossStackReferenceStrengthParameters(strength awscdk.ReferenceStrength) error {
+	return nil
+}
+
 func (c *jsiiProxy_CfnX509AuthenticationDatabaseUser) validateApplyRemovalPolicyParameters(options *awscdk.RemovalPolicyOptions) error {
+	return nil
+}
+
+func (c *jsiiProxy_CfnX509AuthenticationDatabaseUser) validateCfnPropertyNameParameters(cdkPropertyName *string) error {
 	return nil
 }
 
@@ -49,6 +61,10 @@ func (c *jsiiProxy_CfnX509AuthenticationDatabaseUser) validateOverrideLogicalIdP
 }
 
 func (c *jsiiProxy_CfnX509AuthenticationDatabaseUser) validateRemoveDependencyParameters(target awscdk.CfnResource) error {
+	return nil
+}
+
+func (c *jsiiProxy_CfnX509AuthenticationDatabaseUser) validateRemoveResourceDependencyParameters(target awscdk.CfnResource) error {
 	return nil
 }
 

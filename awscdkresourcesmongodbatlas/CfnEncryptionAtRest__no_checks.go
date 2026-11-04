@@ -32,7 +32,19 @@ func (c *jsiiProxy_CfnEncryptionAtRest) validateAddPropertyOverrideParameters(pr
 	return nil
 }
 
+func (c *jsiiProxy_CfnEncryptionAtRest) validateAddResourceDependencyParameters(target awscdk.CfnResource) error {
+	return nil
+}
+
+func (c *jsiiProxy_CfnEncryptionAtRest) validateApplyCrossStackReferenceStrengthParameters(strength awscdk.ReferenceStrength) error {
+	return nil
+}
+
 func (c *jsiiProxy_CfnEncryptionAtRest) validateApplyRemovalPolicyParameters(options *awscdk.RemovalPolicyOptions) error {
+	return nil
+}
+
+func (c *jsiiProxy_CfnEncryptionAtRest) validateCfnPropertyNameParameters(cdkPropertyName *string) error {
 	return nil
 }
 
@@ -49,6 +61,10 @@ func (c *jsiiProxy_CfnEncryptionAtRest) validateOverrideLogicalIdParameters(newL
 }
 
 func (c *jsiiProxy_CfnEncryptionAtRest) validateRemoveDependencyParameters(target awscdk.CfnResource) error {
+	return nil
+}
+
+func (c *jsiiProxy_CfnEncryptionAtRest) validateRemoveResourceDependencyParameters(target awscdk.CfnResource) error {
 	return nil
 }
 
