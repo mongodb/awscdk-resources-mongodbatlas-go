@@ -1865,6 +1865,104 @@ func init() {
 		reflect.TypeOf((*CfnMaintenanceWindowPropsProtectedHours)(nil)).Elem(),
 	)
 	_jsii_.RegisterClass(
+		"awscdk-resources-mongodbatlas.CfnMetricIntegration",
+		reflect.TypeOf((*CfnMetricIntegration)(nil)).Elem(),
+		[]_jsii_.Member{
+			_jsii_.MemberMethod{JsiiMethod: "addDeletionOverride", GoMethod: "AddDeletionOverride"},
+			_jsii_.MemberMethod{JsiiMethod: "addDependency", GoMethod: "AddDependency"},
+			_jsii_.MemberMethod{JsiiMethod: "addDependsOn", GoMethod: "AddDependsOn"},
+			_jsii_.MemberMethod{JsiiMethod: "addMetadata", GoMethod: "AddMetadata"},
+			_jsii_.MemberMethod{JsiiMethod: "addOverride", GoMethod: "AddOverride"},
+			_jsii_.MemberMethod{JsiiMethod: "addPropertyDeletionOverride", GoMethod: "AddPropertyDeletionOverride"},
+			_jsii_.MemberMethod{JsiiMethod: "addPropertyOverride", GoMethod: "AddPropertyOverride"},
+			_jsii_.MemberMethod{JsiiMethod: "addResourceDependency", GoMethod: "AddResourceDependency"},
+			_jsii_.MemberMethod{JsiiMethod: "applyCrossStackReferenceStrength", GoMethod: "ApplyCrossStackReferenceStrength"},
+			_jsii_.MemberMethod{JsiiMethod: "applyRemovalPolicy", GoMethod: "ApplyRemovalPolicy"},
+			_jsii_.MemberProperty{JsiiProperty: "attrMetricIntegrationId", GoGetter: "AttrMetricIntegrationId"},
+			_jsii_.MemberProperty{JsiiProperty: "cfnOptions", GoGetter: "CfnOptions"},
+			_jsii_.MemberProperty{JsiiProperty: "cfnProperties", GoGetter: "CfnProperties"},
+			_jsii_.MemberMethod{JsiiMethod: "cfnPropertyName", GoMethod: "CfnPropertyName"},
+			_jsii_.MemberProperty{JsiiProperty: "cfnPropertyNames", GoGetter: "CfnPropertyNames"},
+			_jsii_.MemberProperty{JsiiProperty: "cfnResourceType", GoGetter: "CfnResourceType"},
+			_jsii_.MemberProperty{JsiiProperty: "creationStack", GoGetter: "CreationStack"},
+			_jsii_.MemberProperty{JsiiProperty: "env", GoGetter: "Env"},
+			_jsii_.MemberMethod{JsiiMethod: "getAtt", GoMethod: "GetAtt"},
+			_jsii_.MemberMethod{JsiiMethod: "getMetadata", GoMethod: "GetMetadata"},
+			_jsii_.MemberProperty{JsiiProperty: "logicalId", GoGetter: "LogicalId"},
+			_jsii_.MemberProperty{JsiiProperty: "node", GoGetter: "Node"},
+			_jsii_.MemberMethod{JsiiMethod: "obtainDependencies", GoMethod: "ObtainDependencies"},
+			_jsii_.MemberMethod{JsiiMethod: "overrideLogicalId", GoMethod: "OverrideLogicalId"},
+			_jsii_.MemberProperty{JsiiProperty: "props", GoGetter: "Props"},
+			_jsii_.MemberProperty{JsiiProperty: "ref", GoGetter: "Ref"},
+			_jsii_.MemberMethod{JsiiMethod: "removeDependency", GoMethod: "RemoveDependency"},
+			_jsii_.MemberMethod{JsiiMethod: "removeResourceDependency", GoMethod: "RemoveResourceDependency"},
+			_jsii_.MemberMethod{JsiiMethod: "renderProperties", GoMethod: "RenderProperties"},
+			_jsii_.MemberMethod{JsiiMethod: "replaceDependency", GoMethod: "ReplaceDependency"},
+			_jsii_.MemberMethod{JsiiMethod: "shouldSynthesize", GoMethod: "ShouldSynthesize"},
+			_jsii_.MemberProperty{JsiiProperty: "stack", GoGetter: "Stack"},
+			_jsii_.MemberMethod{JsiiMethod: "toString", GoMethod: "ToString"},
+			_jsii_.MemberProperty{JsiiProperty: "updatedProperites", GoGetter: "UpdatedProperites"},
+			_jsii_.MemberProperty{JsiiProperty: "updatedProperties", GoGetter: "UpdatedProperties"},
+			_jsii_.MemberMethod{JsiiMethod: "validateProperties", GoMethod: "ValidateProperties"},
+			_jsii_.MemberMethod{JsiiMethod: "with", GoMethod: "With"},
+		},
+		func() interface{} {
+			j := jsiiProxy_CfnMetricIntegration{}
+			_jsii_.InitJsiiProxy(&j.Type__awscdkCfnResource)
+			return &j
+		},
+	)
+	_jsii_.RegisterStruct(
+		"awscdk-resources-mongodbatlas.CfnMetricIntegrationProps",
+		reflect.TypeOf((*CfnMetricIntegrationProps)(nil)).Elem(),
+	)
+	_jsii_.RegisterEnum(
+		"awscdk-resources-mongodbatlas.CfnMetricIntegrationPropsAggregationTemporality",
+		reflect.TypeOf((*CfnMetricIntegrationPropsAggregationTemporality)(nil)).Elem(),
+		map[string]interface{}{
+			"DELTA": CfnMetricIntegrationPropsAggregationTemporality_DELTA,
+			"CUMULATIVE": CfnMetricIntegrationPropsAggregationTemporality_CUMULATIVE,
+		},
+	)
+	_jsii_.RegisterEnum(
+		"awscdk-resources-mongodbatlas.CfnMetricIntegrationPropsAuthType",
+		reflect.TypeOf((*CfnMetricIntegrationPropsAuthType)(nil)).Elem(),
+		map[string]interface{}{
+			"HEADER": CfnMetricIntegrationPropsAuthType_HEADER,
+			"OAUTH2": CfnMetricIntegrationPropsAuthType_OAUTH2,
+		},
+	)
+	_jsii_.RegisterEnum(
+		"awscdk-resources-mongodbatlas.CfnMetricIntegrationPropsIntegrationType",
+		reflect.TypeOf((*CfnMetricIntegrationPropsIntegrationType)(nil)).Elem(),
+		map[string]interface{}{
+			"OTEL": CfnMetricIntegrationPropsIntegrationType_OTEL,
+		},
+	)
+	_jsii_.RegisterEnum(
+		"awscdk-resources-mongodbatlas.CfnMetricIntegrationPropsMetricSelection",
+		reflect.TypeOf((*CfnMetricIntegrationPropsMetricSelection)(nil)).Elem(),
+		map[string]interface{}{
+			"ATLAS_STREAM_PROCESSING": CfnMetricIntegrationPropsMetricSelection_ATLAS_STREAM_PROCESSING,
+			"MONGODB_METRICS": CfnMetricIntegrationPropsMetricSelection_MONGODB_METRICS,
+			"HARDWARE_METRICS": CfnMetricIntegrationPropsMetricSelection_HARDWARE_METRICS,
+			"DB_STATS": CfnMetricIntegrationPropsMetricSelection_DB_STATS,
+			"QUERY_SHAPE_INSIGHTS": CfnMetricIntegrationPropsMetricSelection_QUERY_SHAPE_INSIGHTS,
+			"SEARCH_METRICS": CfnMetricIntegrationPropsMetricSelection_SEARCH_METRICS,
+			"SHARDING_METRICS": CfnMetricIntegrationPropsMetricSelection_SHARDING_METRICS,
+		},
+	)
+	_jsii_.RegisterEnum(
+		"awscdk-resources-mongodbatlas.CfnMetricIntegrationPropsProviderType",
+		reflect.TypeOf((*CfnMetricIntegrationPropsProviderType)(nil)).Elem(),
+		map[string]interface{}{
+			"CUSTOM": CfnMetricIntegrationPropsProviderType_CUSTOM,
+			"DATADOG": CfnMetricIntegrationPropsProviderType_DATADOG,
+			"DYNATRACE": CfnMetricIntegrationPropsProviderType_DYNATRACE,
+			"NEW_RELIC": CfnMetricIntegrationPropsProviderType_NEW_RELIC,
+		},
+	)
+	_jsii_.RegisterClass(
 		"awscdk-resources-mongodbatlas.CfnMongoDbEmployeeAccessGrant",
 		reflect.TypeOf((*CfnMongoDbEmployeeAccessGrant)(nil)).Elem(),
 		[]_jsii_.Member{
@@ -3900,6 +3998,10 @@ func init() {
 		},
 	)
 	_jsii_.RegisterStruct(
+		"awscdk-resources-mongodbatlas.Header",
+		reflect.TypeOf((*Header)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
 		"awscdk-resources-mongodbatlas.InheritedRole",
 		reflect.TypeOf((*InheritedRole)(nil)).Elem(),
 	)
@@ -4123,6 +4225,18 @@ func init() {
 		},
 	)
 	_jsii_.RegisterStruct(
+		"awscdk-resources-mongodbatlas.Oauth",
+		reflect.TypeOf((*Oauth)(nil)).Elem(),
+	)
+	_jsii_.RegisterEnum(
+		"awscdk-resources-mongodbatlas.OauthClientAuthMethod",
+		reflect.TypeOf((*OauthClientAuthMethod)(nil)).Elem(),
+		map[string]interface{}{
+			"CLIENT_SECRET": OauthClientAuthMethod_CLIENT_SECRET,
+			"PRIVATE_KEY_JWT": OauthClientAuthMethod_PRIVATE_KEY_JWT,
+		},
+	)
+	_jsii_.RegisterStruct(
 		"awscdk-resources-mongodbatlas.OnDemandPolicyItem",
 		reflect.TypeOf((*OnDemandPolicyItem)(nil)).Elem(),
 	)
@@ -4208,6 +4322,10 @@ func init() {
 		reflect.TypeOf((*ReadPreference)(nil)).Elem(),
 	)
 	_jsii_.RegisterStruct(
+		"awscdk-resources-mongodbatlas.RedactedHeader",
+		reflect.TypeOf((*RedactedHeader)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
 		"awscdk-resources-mongodbatlas.Resource",
 		reflect.TypeOf((*Resource)(nil)).Elem(),
 	)
@@ -4274,6 +4392,10 @@ func init() {
 	_jsii_.RegisterStruct(
 		"awscdk-resources-mongodbatlas.SecretDefinition",
 		reflect.TypeOf((*SecretDefinition)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
+		"awscdk-resources-mongodbatlas.SigningKeyInfo",
+		reflect.TypeOf((*SigningKeyInfo)(nil)).Elem(),
 	)
 	_jsii_.RegisterStruct(
 		"awscdk-resources-mongodbatlas.Specs",

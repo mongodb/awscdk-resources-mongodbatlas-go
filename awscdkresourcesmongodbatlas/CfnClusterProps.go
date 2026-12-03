@@ -56,6 +56,10 @@ type CfnClusterProps struct {
 	//
 	// MongoDB Cloud supports Internet Security Research Group.
 	RootCertType *string `field:"optional" json:"rootCertType" yaml:"rootCertType"`
+	// Flag that indicates whether the operation skips waiting for the cluster to reach IDLE before reporting success.
+	//
+	// When true, the operation reports success as soon as Atlas accepts the request, while the cluster is still converging. Set this only if your stack exceeds the CloudFormation operation timeout. Atlas failures after the operation reports success are not reported back to CloudFormation.
+	SkipWaitForIdle *bool `field:"optional" json:"skipWaitForIdle" yaml:"skipWaitForIdle"`
 	// List of settings that configure your cluster regions.
 	//
 	// For Global Clusters, each object in the array represents a zone where your clusters nodes deploy. For non-Global replica sets and sharded clusters, this array has one object representing where your clusters nodes deploy.
